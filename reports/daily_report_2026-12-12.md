@@ -1,15 +1,15 @@
 # Daily Undervalued Online Business Acquisition Radar
-**Report Date:** 2026-12-12 | **Generated At:** 2026-12-12 00:59 UTC | **Schedule:** 08:00 Africa/Casablanca
+**Report Date:** 2026-12-12 | **Generated At:** 2026-12-12 23:32 UTC | **Schedule:** 08:00 Africa/Casablanca
 
 ---
 
 ## A. Executive Summary
 
-- **Total Listings Audited Today:** 431
-- **Promising Candidates Identified:** 14
-- **Strong Candidates Under $1,000 Budget:** 11
-- **Significant Price Reductions / Changes:** 4
-- **Watchlist Monitored:** 142
+- **Total Listings Audited Today:** 432
+- **Promising Candidates Identified:** 15
+- **Strong Candidates Under $1,000 Budget:** 12
+- **Significant Price Reductions / Changes:** 7
+- **Watchlist Monitored:** 145
 
 > **Top Opportunity of the Day:** **[PuzzleBind | AI Puzzle Publishing Studio For KDP| 100,000 Puzzles Verified](https://flippa.com/14810854-ai-saas-platform-for-creating-sudoku-word-search-and-maze-books-with-kdp-formatted-pdf-exports-ideal-asset-for-beginners-intermediates)**  
 > **Price:** $950 USD | **Score:** 85.0/100 | **Source:** Flippa  
@@ -464,6 +464,48 @@ DISCOUNTED REPLACEMENT PLAY: Priced at $490, this asset trades well below its es
   *Note: Ad-equivalent value represents what an advertiser would pay Google Ads for this search volume at prevailing niche CPCs. It is NOT current revenue.*
 - **Achievable Monetization Potential:** **$182/month** *(via targeted affiliate partnerships & non-intrusive display ads)*
 - **Estimated Rebuild Cost & Time:** **$2,520** across **8 months** *(buying saves ~8 months of Google sandbox aging and build effort)*
+
+#### 30-Day Turnaround Playbook
+- Day 1-7: Secure domain, repository, and asset credentials.
+- Day 8-14: Fix UI usability bottlenecks and mobile responsive layout.
+- Day 15-21: Implement Google Analytics 4, Search Console, and basic AdSense/affiliate tracking.
+- Day 22-30: Begin targeted distribution across relevant subreddits, communities, and directory submissions.
+- **Required Improvement Capital:** ~$50 | **Weekly Time Commitment:** ~4.0 hrs/week
+
+#### Key Risks & Pre-Purchase Due Diligence Checklist
+**Mandatory Verification Steps:**
+- [ ] Request read-only Google Search Console (GSC) and Google Analytics 4 (GA4) access for the past 12 months.
+- [ ] Verify domain ownership via WHOIS / DNS TXT challenge before escrow initiation.
+- [ ] Use Escrow.com or marketplace escrow with milestone release conditioned on successful code, domain, and asset transfer.
+- [ ] Inspect live video screen-share or direct read-only export of payment processor (Stripe/PayPal/Paddle/Lemon Squeezy) including refunds.
+
+**Recommended Next Action:** `Contact seller via marketplace messaging to request 12-month Google Analytics read-only access.`
+
+---
+
+### #12. [Perlinia](https://flippa.com/14802473-perlinia-com-women-s-fashion-shopify-brand-ready-to-run-store-curated-products-supplier-access-automated-fulfillment-approved-gmc-paypal-only-checkout)
+**Score:** `70.0/100` | **Classification:** `BUYER SHORTLIST` | **Confidence:** `VERIFIED`
+
+| Metric | Value | Data Source / Label |
+|---|---|---|
+| **Marketplace** | Flippa | [Direct Listing Link](https://flippa.com/14802473-perlinia-com-women-s-fashion-shopify-brand-ready-to-run-store-curated-products-supplier-access-automated-fulfillment-approved-gmc-paypal-only-checkout) |
+| **Asking Price** | **$690** | Seller Listed |
+| **Estimated All-In Cost** | **$770** | Inferred (Price + $64 Escrow + $15 Transfer) |
+| **Business Model & Niche** | E-commerce | perlinia.com |
+| **Monthly Organic Visits** | **3,220 visits** | Verified (GA4/GSC) |
+| **Monthly Search Clicks** | 3,220 clicks | Third-Party Estimated |
+| **Claimed Revenue / Profit** | $161 / $72/mo | Verified (Stripe/Bank) |
+| **Estimated Payback Period** | **15.3 months** | Conservative Cash Flow Model |
+| **Domain Age & Authority** | 0.0 yrs (DA Proxy: 26) | Third-Party Estimated |
+
+#### Why This Opportunity Is Undervalued
+DISCOUNTED REPLACEMENT PLAY: Priced at $690, this asset trades well below its estimated rebuild cost of ~$2610. Acquiring the established domain history, code, and existing search presence bypasses the 6-month Google sandbox and setup friction.
+
+#### Traffic Valuation (Advertising-Equivalent vs Commercial Cash Flow)
+- **Ad-Equivalent Traffic Value:** **$77/month** *(Low: $31 | High: $170)*
+  *Note: Ad-equivalent value represents what an advertiser would pay Google Ads for this search volume at prevailing niche CPCs. It is NOT current revenue.*
+- **Achievable Monetization Potential:** **$193/month** *(via targeted affiliate partnerships & non-intrusive display ads)*
+- **Estimated Rebuild Cost & Time:** **$2,610** across **8 months** *(buying saves ~8 months of Google sandbox aging and build effort)*
 
 #### 30-Day Turnaround Playbook
 - Day 1-7: Secure domain, repository, and asset credentials.
