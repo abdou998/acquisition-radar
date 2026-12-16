@@ -1,5 +1,5 @@
 # Daily Undervalued Online Business Acquisition Radar
-**Report Date:** 2026-12-16 | **Generated At:** 2026-12-16 03:21 UTC | **Schedule:** 08:00 Africa/Casablanca
+**Report Date:** 2026-12-16 | **Generated At:** 2026-12-16 18:33 UTC | **Schedule:** 08:00 Africa/Casablanca
 
 ---
 
@@ -32,18 +32,18 @@ No candidates met the minimum score threshold (>= 70/100) within the $1,000 budg
 - **Content Gap & Expansion Opportunity:** Target high-intent commercial keywords: 'best micro-saas for small business', 'reddit online alternatives', and comparison landing pages.
 - **Promising Next Action:** Target commercial keyword comparison tables and update top 5 legacy pages with fresh rich snippets.
 
-### [Product Discovery and Launch Platform](https://www.microns.io/startup-listings/product-discovery-and-launch-platform) (`$10,000` - Microns)
+### [Height Predictor Mobile App](https://www.microns.io/startup-listings/height-predictor-mobile-app) (`$7,900` - Microns)
 - **Domain & Search Trajectory:** `Domain masked` | 0.0 years old | Trend: **STABLE** (+0.0%)
-- **Search Intent Quality:** 70% commercial/transactional intent | Top terms: *product online, discovery online, launch online*
+- **Search Intent Quality:** 70% commercial/transactional intent | Top terms: *height online, predictor online, mobile online*
 - **AI Overviews Vulnerability:** `LOW`
-- **Content Gap & Expansion Opportunity:** Target high-intent commercial keywords: 'best micro-saas for small business', 'product online alternatives', and comparison landing pages.
+- **Content Gap & Expansion Opportunity:** Target high-intent commercial keywords: 'best micro-saas for small business', 'height online alternatives', and comparison landing pages.
 - **Promising Next Action:** Target commercial keyword comparison tables and update top 5 legacy pages with fresh rich snippets.
 
-### [Website Analytics Platform](https://www.microns.io/startup-listings/website-analytics-platform-99df6) (`$20,000` - Microns)
+### [Downloader for Splice](https://www.microns.io/startup-listings/downloader-for-splice) (`$1,350` - Microns)
 - **Domain & Search Trajectory:** `Domain masked` | 0.0 years old | Trend: **STABLE** (+0.0%)
-- **Search Intent Quality:** 70% commercial/transactional intent | Top terms: *website online, analytics online, platform online*
+- **Search Intent Quality:** 70% commercial/transactional intent | Top terms: *downloader online, splice online*
 - **AI Overviews Vulnerability:** `LOW`
-- **Content Gap & Expansion Opportunity:** Target high-intent commercial keywords: 'best micro-saas for small business', 'website online alternatives', and comparison landing pages.
+- **Content Gap & Expansion Opportunity:** Target high-intent commercial keywords: 'best micro-saas for small business', 'downloader online alternatives', and comparison landing pages.
 - **Promising Next Action:** Target commercial keyword comparison tables and update top 5 legacy pages with fresh rich snippets.
 
 ---
@@ -58,7 +58,7 @@ No candidates met the minimum score threshold (>= 70/100) within the $1,000 budg
 | [Downloader for Splice...](https://www.microns.io/startup-listings/downloader-for-splice) | Micro-SaaS | $1,350 | **$1,350** | Unchanged | Watchlist (Score: 66) |
 | [Vilmoria - Automated Women's Fashio...](https://flippa.com/14352775-vilmoria-is-a-ready-to-operate-women-s-fashion-store-with-653-in-sales-200-products-and-full-supplier-automation-ideal-for-scaling-with-paid-ads) | E-commerce | $790 | **$790** | Unchanged | Watchlist (Score: 64) |
 | [AKitchenDiary - Brandable Food Reci...](https://flippa.com/13921630-a-fast-rising-brandable-food-recipe-blog-that-makes-100-monthly-from-ads-and-sponsorships-easy-with-opportunity-to-scale-revenue) | Content/SEO Site | $1,000 | **$1,000** | Unchanged | Watchlist (Score: 63) |
-| [PawLove – Social Network for Pet Lo...](https://www.sideprojectors.com/project/121083/pawlove-social-network-for-pet-lovers) | Other | $5,900 | **$3,500** | -40.7% ($-2,400) | Price Reduced 📉 |
+| [Ivory Funding - Futures Prop Firm S...](https://www.sideprojectors.com/project/121975/ivory-funding-futures-prop-firm-software) | Micro-SaaS | $34,995 | **$12,995** | -62.9% ($-22,000) | Price Reduced 📉 |
 
 ---
 
